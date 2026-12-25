@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T13:52:42.198Z",
+  "updatedAt": "2026-12-25T13:52:50.677Z",
   "items": [
     {
       "id": "a666d544-b2ad-5060-a3d6-32b117d873af",
@@ -145,18 +145,6 @@
       "customer": "",
       "createdAt": "2026-01-01T10:11:00.000Z",
       "updatedAt": "2026-01-01T10:11:00.000Z"
-    },
-    {
-      "id": "330a4a5c-c1ac-446d-9a29-8febfe0d8343",
-      "section": "anime",
-      "parentId": null,
-      "name": "Проверка связи",
-      "score": 10,
-      "status": "Просмотрено",
-      "notes": "Тестовая запись — сейчас удалим.",
-      "customer": "",
-      "createdAt": "2026-12-25T13:52:42.197Z",
-      "updatedAt": "2026-12-25T13:52:42.197Z"
     }
   ]
 }

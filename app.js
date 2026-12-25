@@ -287,7 +287,7 @@
     }
     if (LOCAL_MODE) {
       return isLocalHost() ? '' :
-        'Сайт ещё не подключён к базе данных. Заполните supabaseUrl и supabaseAnonKey в config.js (инструкция — в README).';
+        'Сайт ещё не подключён к базе данных. Заполните supabaseUrl и supabaseAnonKey в config.js.';
     }
     if (!ANON_KEY) return 'В config.js не указан supabaseAnonKey — публичный ключ проекта Supabase.';
     return '';
@@ -876,7 +876,7 @@
 
   function setupLoginTexts() {
     if (IS_GH) {
-      els.loginHint.textContent = 'Просмотр открыт всем. Чтобы редактировать список, вставьте токен доступа GitHub — fine-grained token с правом Contents: Read and write для этого репозитория (как его получить — в README).';
+      els.loginHint.textContent = 'Просмотр открыт всем. Чтобы редактировать список, вставьте токен доступа GitHub — fine-grained token с правом Contents: Read and write для этого репозитория.';
       els.loginPasswordLabel.textContent = 'Токен доступа';
       els.loginPassword.placeholder = LOCAL_MODE ? 'Локальный предпросмотр: demo' : 'github_pat_…';
       els.loginLocalHint.innerHTML = 'Локальный предпросмотр — токен <code>demo</code>';
@@ -1058,8 +1058,7 @@
       '<p class="state-text"><strong>Не удалось загрузить данные</strong></p>' +
       (state.error ? '<p class="state-detail">' + escapeHtml(state.error) + '</p>' : '') +
       '<p class="state-detail">Проверьте интернет-соединение. Если сайт открыт на GitHub Pages, ' +
-      'убедитесь, что в <code>config.js</code> правильно указан репозиторий и загружен файл <code>data/list.json</code> ' +
-      '(инструкция — в README).</p>' +
+      'убедитесь, что в <code>config.js</code> правильно указан репозиторий и загружен файл <code>data/list.json</code>.</p>' +
       '<button type="button" class="btn ghost" id="retryBtn">' + ICONS.retry + ' Повторить</button>';
 
     const retryBtn = document.getElementById('retryBtn');

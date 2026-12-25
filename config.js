@@ -5,9 +5,9 @@ window.APP_CONFIG = {
   // Где хранятся данные:
   //   'github'   — файл data/list.json в вашем репозитории GitHub (по умолчанию).
   //                Ничего регистрировать не нужно. Для редактирования на сайте
-  //                понадобится токен доступа GitHub (fine-grained token, см. README).
+  //                понадобится токен доступа GitHub (fine-grained token).
   //   'supabase' — база PostgreSQL в Supabase (нужны supabaseUrl, supabaseAnonKey
-  //                и пользователь; инструкция — в README).
+  //                и пользователь).
   backend: 'github',
 
   // --- Режим 'github' ---

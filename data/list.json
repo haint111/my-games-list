@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-25T13:46:38.000Z",
+  "items": [
+    {
+      "id": "a666d544-b2ad-5060-a3d6-32b117d873af",
+      "section": "games",
+      "parentId": null,
+      "name": "God of War",
+      "score": null,
+      "status": "В процессе",
+      "notes": "старт 23.12 в 18-19 по мск",
+      "customer": "kotostrofichniy",
+      "createdAt": "2026-01-01T10:00:00.000Z",
+      "updatedAt": "2026-01-01T10:00:00.000Z"
+    },
+    {
+      "id": "bf616042-c741-51c7-be2d-44f03ca322e9",
+      "section": "games",
+      "parentId": null,
+      "name": "Clair Obscur: Expedition 33",
+      "score": 11,
+      "status": "Пройдена",
+      "notes": "Вся игра офигенная, даже боевка не задушнила. Выбрала концовку с уничтожением холста.",
+      "customer": "kotostrofichniy",
+      "createdAt": "2026-01-01T10:01:00.000Z",
+      "updatedAt": "2026-01-01T10:01:00.000Z"
+    },
+    {
+      "id": "a8f5fe8f-795d-553c-b053-63930628bf5e",
+      "section": "games",
+      "parentId": null,
+      "name": "MiSide",
+      "score": 10,
+      "status": "Пройдена",
+      "notes": "Прик игрушка",
+      "customer": "",
+      "createdAt": "2026-01-01T10:02:00.000Z",
+      "updatedAt": "2026-01-01T10:02:00.000Z"
+    },
+    {
+      "id": "db7a3d81-a447-5d46-b4f8-e39488f4e26d",
+      "section": "games",
+      "parentId": null,
+      "name": "milk outside a bag of milk outside a bag of milk",
+      "score": 10,
+      "status": "Пройдена",
+      "notes": "Играла вне стрима, но оч понравилось, советую пройти. Прикольный психологический хоррор",
+      "customer": "",
+      "createdAt": "2026-01-01T10:03:00.000Z",
+      "updatedAt": "2026-01-01T10:03:00.000Z"
+    },
+    {
+      "id": "55143304-0244-566e-a5c4-71505d3d5ca3",
+      "section": "games",
+      "parentId": null,
+      "name": "Dark Souls 3",
+      "score": 10,
+      "status": "Пройдена",
+      "notes": "",
+      "customer": "",
+      "createdAt": "2026-01-01T10:04:00.000Z",
+      "updatedAt": "2026-01-01T10:04:00.000Z"
+    },
+    {
+      "id": "29b3c94c-be4b-53f0-98a3-ceb55ed0124f",
+      "section": "games",
+      "parentId": null,
+      "name": "The Witcher 3: Wild Hunt",
+      "score": 9,
+      "status": "Пройдена",
+      "notes": "Прошла на плохую концовку, жаль Цири",
+      "customer": "kotostrofichniy",
+      "createdAt": "2026-01-01T10:05:00.000Z",
+      "updatedAt": "2026-01-01T10:05:00.000Z"
+    },
+    {
+      "id": "ab8c1624-7a67-5308-acb7-73c5c618719c",
+      "section": "games",
+      "parentId": "29b3c94c-be4b-53f0-98a3-ceb55ed0124f",
+      "name": "DLC Каменные сердца",
+      "score": 10,
+      "status": "Пройдена",
+      "notes": "Хорошая концовка, оч понравилось длс",
+      "customer": "kotostrofichniy",
+      "createdAt": "2026-01-01T10:06:00.000Z",
+      "updatedAt": "2026-01-01T10:06:00.000Z"
+    },
+    {
+      "id": "40139383-e028-5391-8895-12cc3c61b067",
+      "section": "games",
+      "parentId": "29b3c94c-be4b-53f0-98a3-ceb55ed0124f",
+      "name": "DLC Кровь и вино",
+      "score": 10,
+      "status": "Пройдена",
+      "notes": "Дабл килл, в целом самая нормальная концовка имхо",
+      "customer": "spartaksshadow",
+      "createdAt": "2026-01-01T10:07:00.000Z",
+      "updatedAt": "2026-01-01T10:07:00.000Z"
+    },
+    {
+      "id": "31652b06-43d2-5bde-a91f-f3601a83c9ae",
+      "section": "games",
+      "parentId": null,
+      "name": "Бесконечное лето",
+      "score": 9,
+      "status": "Пройдена",
+      "notes": "Хорошая новелла",
+      "customer": "",
+      "createdAt": "2026-01-01T10:08:00.000Z",
+      "updatedAt": "2026-01-01T10:08:00.000Z"
+    },
+    {
+      "id": "f3552eaa-f890-5b24-a839-87015d25176d",
+      "section": "games",
+      "parentId": null,
+      "name": "Code Vein",
+      "score": 6,
+      "status": "Пройдена",
+      "notes": "",
+      "customer": "",
+      "createdAt": "2026-01-01T10:09:00.000Z",
+      "updatedAt": "2026-01-01T10:09:00.000Z"
+    },
+    {
+      "id": "2119cc0c-ef09-5ec0-a7ac-eed1552967aa",
+      "section": "games",
+      "parentId": null,
+      "name": "Outlast",
+      "score": 3,
+      "status": "Пройдена",
+      "notes": "Ненавижу ужастики",
+      "customer": "",
+      "createdAt": "2026-01-01T10:10:00.000Z",
+      "updatedAt": "2026-01-01T10:10:00.000Z"
+    },
+    {
+      "id": "722b6a08-31c0-57b1-b82b-ae050c35a328",
+      "section": "games",
+      "parentId": null,
+      "name": "Outlast 2",
+      "score": 3,
+      "status": "Пройдена",
+      "notes": "Ненавижу ужастики",
+      "customer": "",
+      "createdAt": "2026-01-01T10:11:00.000Z",
+      "updatedAt": "2026-01-01T10:11:00.000Z"
+    }
+  ]
+}

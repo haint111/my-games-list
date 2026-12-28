@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T21:19:01.497Z",
+  "updatedAt": "2026-12-28T21:20:18.429Z",
   "items": [
     {
       "id": "a666d544-b2ad-5060-a3d6-32b117d873af",
@@ -145,6 +145,18 @@
       "customer": "",
       "createdAt": "2026-01-01T10:11:00.000Z",
       "updatedAt": "2026-01-01T10:11:00.000Z"
+    },
+    {
+      "id": "f8063593-a226-47ea-8c08-e9eed6eed46e",
+      "section": "anime",
+      "parentId": null,
+      "name": "Блич: Тысячелетняя кровавая война — Бедствие",
+      "score": null,
+      "status": "Просмотрено",
+      "notes": "",
+      "customer": "f1lorest",
+      "createdAt": "2026-12-28T21:20:18.429Z",
+      "updatedAt": "2026-12-28T21:20:18.429Z"
     }
   ]
 }
